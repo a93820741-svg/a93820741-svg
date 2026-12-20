@@ -29,12 +29,12 @@ I am a detail-oriented **Data Analyst** with a Diploma background from *UITPE Co
 ## 📊 Featured Projects
 
 | Project | Summary & Business Impact | Tools Used |
-| :--- | :--- | :--- |
-| [Used Car Market Intelligence](Aapka_Project_Link_1) | Performed end-to-end EDA to uncover pricing drivers, depreciation patterns, and brand valuation insights. | Python, Pandas, Matplotlib, Seaborn |
-| [HR Employee Attrition Analysis](Aapka_Project_Link_2) | Analyzed employee demographics, salary, and job satisfaction to identify key factors behind attrition. | Python, EDA, Statistical Analysis |
-| [Revenue Leakage Billing Analysis](Aapka_Project_Link_3) | Audited billing records to detect under-billing anomalies and recommend improvements to recover lost revenue. | Python, SQL, Data Auditing |
-| [Digital Banking Financial Intelligence](Aapka_Project_Link_4) | Conducted digital banking data auditing and financial intelligence analysis using advanced SQL schemas and queries. | SQL, MySQL, Financial Intelligence |
-| [Manufacturing-Intelligence-Analytics-Live-Dashboard-]((https://github.com/a93820741-svg/Manufacturing-Intelligence-Analytics-Live-Dashboard-)) ([Live Dashboard](Dashboard_Link)) | Built an end-to-end manufacturing analytics pipeline and interactive web dashboard to track production KPIs, quality, downtime, and operational costs. | Python, SQL, MySQL, Power BI (DAX) |
+|---|---|---|
+| [Used Car Market Intelligence](YOUR_PROJECT_LINK_1) | Analyzed car pricing, depreciation and brand valuation. | Python, Pandas, Matplotlib, Seaborn |
+| [HR Employee Attrition Analysis](YOUR_PROJECT_LINK_2) | Identified factors affecting employee attrition. | Python, EDA, Statistics |
+| [Revenue Leakage Billing Analysis](YOUR_PROJECT_LINK_3) | Identified billing anomalies and potential revenue loss. | Python, SQL |
+| [Digital Banking Financial Intelligence](YOUR_PROJECT_LINK_4) | Analyzed digital banking data using SQL queries. | SQL, MySQL |
+| [Manufacturing Intelligence Analytics](https://github.com/a93820741-svg/Manufacturing-Intelligence-Analytics-Live-Dashboard-) | Built an interactive manufacturing analytics dashboard. | Python, SQL, MySQL, Power BI |
 
 ## 📫 Connect With Me
 
