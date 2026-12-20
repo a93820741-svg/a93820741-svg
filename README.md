@@ -34,7 +34,7 @@ I am a detail-oriented **Data Analyst** with a Diploma background from *UITPE Co
 | [HR Employee Attrition Analysis](Aapka_Project_Link_2) | Analyzed employee demographics, salary, and job satisfaction to identify key factors behind attrition. | Python, EDA, Statistical Analysis |
 | [Revenue Leakage Billing Analysis](Aapka_Project_Link_3) | Audited billing records to detect under-billing anomalies and recommend improvements to recover lost revenue. | Python, SQL, Data Auditing |
 | [Digital Banking Financial Intelligence](Aapka_Project_Link_4) | Conducted digital banking data auditing and financial intelligence analysis using advanced SQL schemas and queries. | SQL, MySQL, Financial Intelligence |
-| [Manufacturing Intelligence Analytics](Aapka_Project_Link_5) ([Live Dashboard](Dashboard_Link)) | Built an end-to-end manufacturing analytics pipeline and interactive web dashboard to track production KPIs, quality, downtime, and operational costs. | Python, SQL, MySQL, Power BI (DAX) |
+| [Manufacturing Intelligence Analytics]([Aapka_Project_Link_5](https://github.com/a93820741-svg/Manufacturing-Intelligence-Analytics-Live-Dashboard-)) ([Live Dashboard](Dashboard_Link)) | Built an end-to-end manufacturing analytics pipeline and interactive web dashboard to track production KPIs, quality, downtime, and operational costs. | Python, SQL, MySQL, Power BI (DAX) |
 
 ## 📫 Connect With Me
 
