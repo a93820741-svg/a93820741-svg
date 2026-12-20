@@ -6,7 +6,9 @@
 - 📍 **Location:** Noida, India
 - 💼 **Status:** Open to Data Analyst / Business Analyst Roles & Internships
 - 📧 **Email:** Ayushbotx@gmail.com
-- 🔗 **LinkedIn:** [linkedin.com/in/aapka-profile]
+- 🔗 **LinkedIn:** [www.linkedin.com/in/
+ayush-rawat-658702387
+]
 
 ## 👨💻 About Me
 
