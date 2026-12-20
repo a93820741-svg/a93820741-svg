@@ -34,7 +34,7 @@ I am a detail-oriented **Data Analyst** with a Diploma background from *UITPE Co
 | [HR Employee Attrition Analysis](YOUR_PROJECT_LINK_2) | Identified factors affecting employee attrition. | Python, EDA, Statistics |
 | [Revenue Leakage Billing Analysis](YOUR_PROJECT_LINK_3) | Identified billing anomalies and potential revenue loss. | Python, SQL |
 | [Digital Banking Financial Intelligence](YOUR_PROJECT_LINK_4) | Analyzed digital banking data using SQL queries. | SQL, MySQL |
-| [Manufacturing Intelligence Analytics](https://github.com/a93820741-svg/Manufacturing-Intelligence-Analytics-Live-Dashboard-) | Built an interactive manufacturing analytics dashboard. | Python, SQL, MySQL, Power BI |
+| [Manufacturing Intelligence Analytics – Live Dashboard](https://github.com/a93820741-svg/Manufacturing-Intelligence-Analytics-Live-Dashboard-) | Built an interactive manufacturing analytics dashboard. | Python, SQL, MySQL, Power BI |
 
 ## 📫 Connect With Me
 
