@@ -72,9 +72,6 @@ I am a detail-oriented **Data Analyst** with a Diploma background from *UITPE Co
 | [Digital Banking Financial Intelligence](Aapka_Project_Link_4) | Conducted digital banking data auditing and financial intelligence analysis using advanced SQL schemas and queries. | SQL, MySQL, Financial Intelligence |
 | [Manufacturing Intelligence Analytics]() ([Live Dashboard](Dashboard_Link)) | Built an end-to-end manufacturing analytics pipeline and interactive web dashboard to track production KPIs, quality, downtime, and operational costs. | Python, SQL, MySQL, Power BI (DAX) |
 
-## 📫 Connect With Me
-
-Feel free to reach out for Data Analyst opportunities, projects, or collaborations at **Ayushbotx@gmail.com**.) ([Live Dashboard](Dashboard_Link)) | Built an end-to-end manufacturing analytics pipeline and interactive web dashboard to track production KPIs, quality, downtime, and operational costs. | Python, SQL, MySQL, Power BI (DAX) |
 
 ## 📫 Connect With Me
 
